@@ -1,0 +1,702 @@
+[
+  {
+    "id": 1,
+    "company": "Startup 1",
+    "industry": "Fintech",
+    "roi": 18,
+    "risk": "Low",
+    "investmentRequired": 111301,
+    "growth": [
+      5,
+      10,
+      15,
+      20
+    ]
+  },
+  {
+    "id": 2,
+    "company": "Startup 2",
+    "industry": "Healthcare",
+    "roi": 24,
+    "risk": "Medium",
+    "investmentRequired": 22177,
+    "growth": [
+      5,
+      10,
+      15,
+      20
+    ]
+  },
+  {
+    "id": 3,
+    "company": "Startup 3",
+    "industry": "Edtech",
+    "roi": 22,
+    "risk": "High",
+    "investmentRequired": 88034,
+    "growth": [
+      5,
+      10,
+      15,
+      20
+    ]
+  },
+  {
+    "id": 4,
+    "company": "Startup 4",
+    "industry": "AI",
+    "roi": 28,
+    "risk": "Low",
+    "investmentRequired": 92324,
+    "growth": [
+      5,
+      10,
+      15,
+      20
+    ]
+  },
+  {
+    "id": 5,
+    "company": "Startup 5",
+    "industry": "Fintech",
+    "roi": 28,
+    "risk": "Medium",
+    "investmentRequired": 53120,
+    "growth": [
+      5,
+      10,
+      15,
+      20
+    ]
+  },
+  {
+    "id": 6,
+    "company": "Startup 6",
+    "industry": "Healthcare",
+    "roi": 18,
+    "risk": "High",
+    "investmentRequired": 107613,
+    "growth": [
+      5,
+      10,
+      15,
+      20
+    ]
+  },
+  {
+    "id": 7,
+    "company": "Startup 7",
+    "industry": "Edtech",
+    "roi": 16,
+    "risk": "Low",
+    "investmentRequired": 92063,
+    "growth": [
+      5,
+      10,
+      15,
+      20
+    ]
+  },
+  {
+    "id": 8,
+    "company": "Startup 8",
+    "industry": "AI",
+    "roi": 12,
+    "risk": "Medium",
+    "investmentRequired": 70562,
+    "growth": [
+      5,
+      10,
+      15,
+      20
+    ]
+  },
+  {
+    "id": 9,
+    "company": "Startup 9",
+    "industry": "Fintech",
+    "roi": 29,
+    "risk": "High",
+    "investmentRequired": 86600,
+    "growth": [
+      5,
+      10,
+      15,
+      20
+    ]
+  },
+  {
+    "id": 10,
+    "company": "Startup 10",
+    "industry": "Healthcare",
+    "roi": 18,
+    "risk": "Low",
+    "investmentRequired": 99714,
+    "growth": [
+      5,
+      10,
+      15,
+      20
+    ]
+  },
+  {
+    "id": 11,
+    "company": "Startup 11",
+    "industry": "Edtech",
+    "roi": 10,
+    "risk": "Medium",
+    "investmentRequired": 72181,
+    "growth": [
+      5,
+      10,
+      15,
+      20
+    ]
+  },
+  {
+    "id": 12,
+    "company": "Startup 12",
+    "industry": "AI",
+    "roi": 12,
+    "risk": "High",
+    "investmentRequired": 47442,
+    "growth": [
+      5,
+      10,
+      15,
+      20
+    ]
+  },
+  {
+    "id": 13,
+    "company": "Startup 13",
+    "industry": "Fintech",
+    "roi": 24,
+    "risk": "Low",
+    "investmentRequired": 32197,
+    "growth": [
+      5,
+      10,
+      15,
+      20
+    ]
+  },
+  {
+    "id": 14,
+    "company": "Startup 14",
+    "industry": "Healthcare",
+    "roi": 10,
+    "risk": "Medium",
+    "investmentRequired": 99772,
+    "growth": [
+      5,
+      10,
+      15,
+      20
+    ]
+  },
+  {
+    "id": 15,
+    "company": "Startup 15",
+    "industry": "Edtech",
+    "roi": 15,
+    "risk": "High",
+    "investmentRequired": 116193,
+    "growth": [
+      5,
+      10,
+      15,
+      20
+    ]
+  },
+  {
+    "id": 16,
+    "company": "Startup 16",
+    "industry": "AI",
+    "roi": 29,
+    "risk": "Low",
+    "investmentRequired": 91465,
+    "growth": [
+      5,
+      10,
+      15,
+      20
+    ]
+  },
+  {
+    "id": 17,
+    "company": "Startup 17",
+    "industry": "Fintech",
+    "roi": 21,
+    "risk": "Medium",
+    "investmentRequired": 107429,
+    "growth": [
+      5,
+      10,
+      15,
+      20
+    ]
+  },
+  {
+    "id": 18,
+    "company": "Startup 18",
+    "industry": "Healthcare",
+    "roi": 26,
+    "risk": "High",
+    "investmentRequired": 68288,
+    "growth": [
+      5,
+      10,
+      15,
+      20
+    ]
+  },
+  {
+    "id": 19,
+    "company": "Startup 19",
+    "industry": "Edtech",
+    "roi": 23,
+    "risk": "Low",
+    "investmentRequired": 68919,
+    "growth": [
+      5,
+      10,
+      15,
+      20
+    ]
+  },
+  {
+    "id": 20,
+    "company": "Startup 20",
+    "industry": "AI",
+    "roi": 14,
+    "risk": "Medium",
+    "investmentRequired": 39384,
+    "growth": [
+      5,
+      10,
+      15,
+      20
+    ]
+  },
+  {
+    "id": 21,
+    "company": "Startup 21",
+    "industry": "Fintech",
+    "roi": 14,
+    "risk": "High",
+    "investmentRequired": 80854,
+    "growth": [
+      5,
+      10,
+      15,
+      20
+    ]
+  },
+  {
+    "id": 22,
+    "company": "Startup 22",
+    "industry": "Healthcare",
+    "roi": 12,
+    "risk": "Low",
+    "investmentRequired": 78236,
+    "growth": [
+      5,
+      10,
+      15,
+      20
+    ]
+  },
+  {
+    "id": 23,
+    "company": "Startup 23",
+    "industry": "Edtech",
+    "roi": 16,
+    "risk": "Medium",
+    "investmentRequired": 98143,
+    "growth": [
+      5,
+      10,
+      15,
+      20
+    ]
+  },
+  {
+    "id": 24,
+    "company": "Startup 24",
+    "industry": "AI",
+    "roi": 19,
+    "risk": "High",
+    "investmentRequired": 111632,
+    "growth": [
+      5,
+      10,
+      15,
+      20
+    ]
+  },
+  {
+    "id": 25,
+    "company": "Startup 25",
+    "industry": "Fintech",
+    "roi": 19,
+    "risk": "Low",
+    "investmentRequired": 70183,
+    "growth": [
+      5,
+      10,
+      15,
+      20
+    ]
+  },
+  {
+    "id": 26,
+    "company": "Startup 26",
+    "industry": "Healthcare",
+    "roi": 11,
+    "risk": "Medium",
+    "investmentRequired": 97859,
+    "growth": [
+      5,
+      10,
+      15,
+      20
+    ]
+  },
+  {
+    "id": 27,
+    "company": "Startup 27",
+    "industry": "Edtech",
+    "roi": 10,
+    "risk": "High",
+    "investmentRequired": 110593,
+    "growth": [
+      5,
+      10,
+      15,
+      20
+    ]
+  },
+  {
+    "id": 28,
+    "company": "Startup 28",
+    "industry": "AI",
+    "roi": 23,
+    "risk": "Low",
+    "investmentRequired": 98566,
+    "growth": [
+      5,
+      10,
+      15,
+      20
+    ]
+  },
+  {
+    "id": 29,
+    "company": "Startup 29",
+    "industry": "Fintech",
+    "roi": 17,
+    "risk": "Medium",
+    "investmentRequired": 67057,
+    "growth": [
+      5,
+      10,
+      15,
+      20
+    ]
+  },
+  {
+    "id": 30,
+    "company": "Startup 30",
+    "industry": "Healthcare",
+    "roi": 28,
+    "risk": "High",
+    "investmentRequired": 109178,
+    "growth": [
+      5,
+      10,
+      15,
+      20
+    ]
+  },
+  {
+    "id": 31,
+    "company": "Startup 31",
+    "industry": "Edtech",
+    "roi": 15,
+    "risk": "Low",
+    "investmentRequired": 100047,
+    "growth": [
+      5,
+      10,
+      15,
+      20
+    ]
+  },
+  {
+    "id": 32,
+    "company": "Startup 32",
+    "industry": "AI",
+    "roi": 22,
+    "risk": "Medium",
+    "investmentRequired": 75602,
+    "growth": [
+      5,
+      10,
+      15,
+      20
+    ]
+  },
+  {
+    "id": 33,
+    "company": "Startup 33",
+    "industry": "Fintech",
+    "roi": 18,
+    "risk": "High",
+    "investmentRequired": 82444,
+    "growth": [
+      5,
+      10,
+      15,
+      20
+    ]
+  },
+  {
+    "id": 34,
+    "company": "Startup 34",
+    "industry": "Healthcare",
+    "roi": 21,
+    "risk": "Low",
+    "investmentRequired": 57564,
+    "growth": [
+      5,
+      10,
+      15,
+      20
+    ]
+  },
+  {
+    "id": 35,
+    "company": "Startup 35",
+    "industry": "Edtech",
+    "roi": 20,
+    "risk": "Medium",
+    "investmentRequired": 66937,
+    "growth": [
+      5,
+      10,
+      15,
+      20
+    ]
+  },
+  {
+    "id": 36,
+    "company": "Startup 36",
+    "industry": "AI",
+    "roi": 16,
+    "risk": "High",
+    "investmentRequired": 22059,
+    "growth": [
+      5,
+      10,
+      15,
+      20
+    ]
+  },
+  {
+    "id": 37,
+    "company": "Startup 37",
+    "industry": "Fintech",
+    "roi": 13,
+    "risk": "Low",
+    "investmentRequired": 51768,
+    "growth": [
+      5,
+      10,
+      15,
+      20
+    ]
+  },
+  {
+    "id": 38,
+    "company": "Startup 38",
+    "industry": "Healthcare",
+    "roi": 29,
+    "risk": "Medium",
+    "investmentRequired": 48442,
+    "growth": [
+      5,
+      10,
+      15,
+      20
+    ]
+  },
+  {
+    "id": 39,
+    "company": "Startup 39",
+    "industry": "Edtech",
+    "roi": 14,
+    "risk": "High",
+    "investmentRequired": 99120,
+    "growth": [
+      5,
+      10,
+      15,
+      20
+    ]
+  },
+  {
+    "id": 40,
+    "company": "Startup 40",
+    "industry": "AI",
+    "roi": 18,
+    "risk": "Low",
+    "investmentRequired": 79422,
+    "growth": [
+      5,
+      10,
+      15,
+      20
+    ]
+  },
+  {
+    "id": 41,
+    "company": "Startup 41",
+    "industry": "Fintech",
+    "roi": 20,
+    "risk": "Medium",
+    "investmentRequired": 101027,
+    "growth": [
+      5,
+      10,
+      15,
+      20
+    ]
+  },
+  {
+    "id": 42,
+    "company": "Startup 42",
+    "industry": "Healthcare",
+    "roi": 17,
+    "risk": "High",
+    "investmentRequired": 29551,
+    "growth": [
+      5,
+      10,
+      15,
+      20
+    ]
+  },
+  {
+    "id": 43,
+    "company": "Startup 43",
+    "industry": "Edtech",
+    "roi": 27,
+    "risk": "Low",
+    "investmentRequired": 61809,
+    "growth": [
+      5,
+      10,
+      15,
+      20
+    ]
+  },
+  {
+    "id": 44,
+    "company": "Startup 44",
+    "industry": "AI",
+    "roi": 11,
+    "risk": "Medium",
+    "investmentRequired": 45275,
+    "growth": [
+      5,
+      10,
+      15,
+      20
+    ]
+  },
+  {
+    "id": 45,
+    "company": "Startup 45",
+    "industry": "Fintech",
+    "roi": 17,
+    "risk": "High",
+    "investmentRequired": 105219,
+    "growth": [
+      5,
+      10,
+      15,
+      20
+    ]
+  },
+  {
+    "id": 46,
+    "company": "Startup 46",
+    "industry": "Healthcare",
+    "roi": 24,
+    "risk": "Low",
+    "investmentRequired": 80296,
+    "growth": [
+      5,
+      10,
+      15,
+      20
+    ]
+  },
+  {
+    "id": 47,
+    "company": "Startup 47",
+    "industry": "Edtech",
+    "roi": 17,
+    "risk": "Medium",
+    "investmentRequired": 119672,
+    "growth": [
+      5,
+      10,
+      15,
+      20
+    ]
+  },
+  {
+    "id": 48,
+    "company": "Startup 48",
+    "industry": "AI",
+    "roi": 17,
+    "risk": "High",
+    "investmentRequired": 117048,
+    "growth": [
+      5,
+      10,
+      15,
+      20
+    ]
+  },
+  {
+    "id": 49,
+    "company": "Startup 49",
+    "industry": "Fintech",
+    "roi": 23,
+    "risk": "Low",
+    "investmentRequired": 87401,
+    "growth": [
+      5,
+      10,
+      15,
+      20
+    ]
+  },
+  {
+    "id": 50,
+    "company": "Startup 50",
+    "industry": "Healthcare",
+    "roi": 18,
+    "risk": "Medium",
+    "investmentRequired": 81545,
+    "growth": [
+      5,
+      10,
+      15,
+      20
+    ]
+  }
+]
